@@ -19,9 +19,9 @@ class TestCreateAd:
 
         assert need_login_text.text == data.NEED_LOGIN_TEXT
 
-    def test_create_ad_logged_in_user(self, chrome, login):
+    def test_create_ad_logged_in_user(self, chrome):
 
-        login
+        h.login(chrome)
         new_name = str(h.genetated_new_ad_name())
 
         chrome.find_element(*l.add_ad_button).click()

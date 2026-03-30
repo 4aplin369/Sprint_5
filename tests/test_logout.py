@@ -1,12 +1,13 @@
 from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions
 from src.locators import Locators as l
+from src.helpers import Helpers as h
 
 
 class TestLogout:
-    def test_logout_correct_user(self, chrome, login):
+    def test_logout_correct_user(self, chrome):
 
-        login
+        h.login(chrome)
 
         chrome.find_element(*l.exit_button).click()
 
