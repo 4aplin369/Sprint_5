@@ -17,7 +17,7 @@ class TestCreateAd:
 
         need_login_text = chrome.find_element(*l.need_login_text)
 
-        assert need_login_text.text == "Чтобы разместить объявление, авторизуйтесь"
+        assert need_login_text.text == data.NEED_LOGIN_TEXT
 
     def test_create_ad_logged_in_user(self, chrome, login):
 
@@ -70,5 +70,5 @@ class TestCreateAd:
         ad_city = chrome.find_elements(*l.ad_city)
 
         assert ad_titles[-1].text == new_name
-        assert ad_city[-1].text == "Санкт-Петербург"
+        assert ad_city[-1].text == data.CITY_FOR_TEST
 
