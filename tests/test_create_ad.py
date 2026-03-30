@@ -2,7 +2,7 @@ import src.data as data
 
 from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions
-from src.helpers import TestHelpers as h
+from src.helpers import Helpers as h
 from src.locators import Locators as l
 
 

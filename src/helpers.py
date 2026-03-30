@@ -4,7 +4,7 @@ from datetime import datetime
 from src.locators import Locators as l
 
 
-class TestHelpers:
+class Helpers:
     def genetated_email():
         par_for_email = int(datetime.now().timestamp())
         email = f"test{par_for_email}@test.com"
