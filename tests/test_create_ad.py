@@ -63,6 +63,7 @@ class TestCreateAd:
             except Exception as e:
                 print(f"Ошибка: {e}")
                 break
+            
         ad_titles = WebDriverWait(chrome, 25).until(
             expected_conditions.visibility_of_any_elements_located(l.ad_title)
         )
